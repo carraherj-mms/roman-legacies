@@ -1,0 +1,1542 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPQR to Today: 8 Roman Legacies Shaping the Modern World</title>
+
+  <!-- Google Fonts: Cinzel, Playfair Display, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Design Tokens -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            travertine: '#FAF7F2',
+            parchment: '#F3EDE2',
+            marble: '#FFFFFF',
+            sandstone: '#E6DFD3',
+            charcoal: '#1C1917',
+            slateStone: '#57534E',
+            crimson: {
+              DEFAULT: '#8B2635',
+              dark: '#6E1C28',
+              light: '#F8ECEE'
+            },
+            bronze: {
+              DEFAULT: '#B48A3E',
+              dark: '#8F6B29',
+              light: '#FBF6EC'
+            }
+          },
+          fontFamily: {
+            cinzel: ['Cinzel', 'serif'],
+            playfair: ['Playfair Display', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          },
+          boxShadow: {
+            editorial: '0 4px 24px -4px rgba(28, 25, 23, 0.06), 0 1px 4px -1px rgba(28, 25, 23, 0.04)',
+            editorialHover: '0 14px 32px -6px rgba(139, 38, 53, 0.12), 0 4px 12px -2px rgba(28, 25, 23, 0.06)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle classical architectural textures & smooth transitions */
+    body {
+      background-color: #FAF7F2;
+      color: #1C1917;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-image: radial-gradient(rgba(180, 138, 62, 0.08) 1px, transparent 0);
+      background-size: 28px 28px;
+    }
+
+    .roman-divider {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .roman-divider::before,
+    .roman-divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #D6CCB9, transparent);
+    }
+
+    /* Card entrance animation */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Custom scrollbar for code & modal views */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F3EDE2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D6CCB9;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #B48A3E;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-crimson selection:text-white">
+
+  <!-- =========================================================
+       EDITORIAL HERO SECTION (Centered Single-Column Layout)
+  ========================================================== -->
+  <section class="relative pt-12 pb-14 sm:pt-18 sm:pb-20 border-b border-sandstone/80">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <!-- Eyebrow Badge -->
+      <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white border border-sandstone shadow-2xs mb-6">
+        <span class="w-2 h-2 rounded-full bg-crimson"></span>
+        <span class="font-cinzel text-xs font-bold tracking-[0.22em] text-crimson uppercase">
+          Interactive History Guide
+        </span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="font-playfair font-bold text-3xl sm:text-5xl lg:text-[3.5rem] text-charcoal leading-[1.12] tracking-tight mb-6">
+        8 Roman Legacies Shaping the Modern World
+      </h1>
+
+      <!-- Subtitle Paragraph (7th-Grade Reading Level) -->
+      <p class="text-base sm:text-lg text-slateStone leading-relaxed max-w-2xl mx-auto mb-8">
+        Even though the Roman Empire fell more than 1,500 years ago, its best ideas never disappeared. Every time you walk on a concrete sidewalk, check the date on your phone, turn on a water faucet, or read a book, you are using an invention that Ancient Romans perfected. Explore eight major Roman breakthroughs and see how they still power our daily lives today.
+      </p>
+
+      <!-- Centered Action Buttons -->
+      <div class="flex flex-wrap items-center justify-center gap-3.5">
+        <a
+          href="#pillars"
+          class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-crimson text-white font-semibold text-sm shadow-sm hover:bg-crimson-dark transition-colors"
+        >
+          <span>Explore the 8 Legacies</span>
+          <span>&darr;</span>
+        </a>
+        <a
+          href="#comparison"
+          class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white border border-sandstone text-charcoal font-semibold text-sm hover:border-bronze hover:bg-bronze-light transition-all"
+        >
+          <span>Then vs. Now Table</span>
+          <span>&darr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       MAIN EXHIBITION: FILTER CONTROLS & 8 LEGACY CARDS
+  ========================================================== -->
+  <main id="pillars" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <!-- Section Title & Interactive Filter / Search Controls -->
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+      <div>
+        <span class="font-cinzel text-xs font-bold tracking-[0.2em] text-crimson uppercase block mb-2">
+          Interactive Museum Guide
+        </span>
+        <h2 class="font-playfair font-bold text-2xl sm:text-4xl text-charcoal">
+          The 8 Roman Legacies
+        </h2>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="relative w-full lg:w-80">
+        <label for="legacy-search" class="sr-only">Search Roman legacies</label>
+        <input
+          id="legacy-search"
+          type="text"
+          placeholder="Search concrete, veto, calendar, roads..."
+          class="w-full pl-10 pr-9 py-2.5 rounded-xl bg-white border border-sandstone text-sm text-charcoal placeholder:text-slateStone/70 focus:outline-none focus:border-crimson focus:ring-2 focus:ring-crimson/15 transition-all"
+        />
+        <svg class="w-4 h-4 text-slateStone absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="M21 21l-4.35-4.35"></path>
+        </svg>
+        <button
+          id="clear-search-btn"
+          type="button"
+          onclick="clearSearch()"
+          class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slateStone hover:text-charcoal text-xs font-bold p-1 cursor-pointer"
+          aria-label="Clear search"
+        >
+          &times;
+        </button>
+      </div>
+    </div>
+
+    <!-- Category Filter Pills -->
+    <div class="flex flex-wrap items-center gap-2.5 mb-8" role="tablist" aria-label="Filter Roman legacies by category">
+      <button
+        type="button"
+        data-category="All"
+        onclick="setCategory('All')"
+        class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-crimson text-white shadow-xs"
+      >
+        All 8 Legacies
+      </button>
+      <button
+        type="button"
+        data-category="Law & Government"
+        onclick="setCategory('Law & Government')"
+        class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-white text-charcoal border border-sandstone hover:border-bronze"
+      >
+        Law &amp; Government
+      </button>
+      <button
+        type="button"
+        data-category="Engineering & Cities"
+        onclick="setCategory('Engineering & Cities')"
+        class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-white text-charcoal border border-sandstone hover:border-bronze"
+      >
+        Engineering &amp; Cities
+      </button>
+      <button
+        type="button"
+        data-category="Language, Time & News"
+        onclick="setCategory('Language, Time & News')"
+        class="filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-white text-charcoal border border-sandstone hover:border-bronze"
+      >
+        Language, Time &amp; News
+      </button>
+    </div>
+
+    <!-- Results Counter -->
+    <div class="flex items-center justify-between text-xs text-slateStone mb-6">
+      <span id="results-count">Showing all 8 Roman legacies &bull; Click "Explore Full Story &amp; Examples" on any card to dive deeper</span>
+      <span class="hidden sm:inline font-cinzel tracking-wider text-bronze-dark">SPQR ARCHIVE</span>
+    </div>
+
+    <!-- 1-to-2 Column Editorial Cards Grid (Spacious for Detailed Text) -->
+    <div id="legacies-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-7">
+      <!-- Populated dynamically via JavaScript -->
+    </div>
+
+    <!-- Empty Search State -->
+    <div id="empty-state" class="hidden bg-white border border-sandstone rounded-2xl p-12 text-center my-6">
+      <div class="w-12 h-12 rounded-full bg-parchment text-bronze-dark flex items-center justify-center mx-auto mb-3 font-cinzel font-bold text-lg">
+        ?
+      </div>
+      <h3 class="font-playfair font-bold text-xl text-charcoal mb-1">No matching legacies found</h3>
+      <p class="text-sm text-slateStone mb-4">Try searching for another word or reset the category filter.</p>
+      <button
+        type="button"
+        onclick="resetFilters()"
+        class="px-4 py-2 rounded-xl bg-crimson text-white text-sm font-semibold hover:bg-crimson-dark transition-colors cursor-pointer"
+      >
+        Show All 8 Legacies
+      </button>
+    </div>
+
+    <!-- =========================================================
+         SIDE-BY-SIDE "THEN VS. NOW" COMPARISON TABLE
+    ========================================================== -->
+    <section id="comparison" class="mt-20 pt-14 border-t border-sandstone">
+      <div class="max-w-3xl mb-8">
+        <span class="font-cinzel text-xs font-bold tracking-[0.2em] text-bronze-dark uppercase block mb-2">
+          Side-by-Side Summary
+        </span>
+        <h2 class="font-playfair font-bold text-2xl sm:text-3xl text-charcoal mb-3">
+          Then vs. Now: Quick Comparison Table
+        </h2>
+        <p class="text-sm sm:text-base text-slateStone">
+          Compare each Ancient Roman invention with the modern version we use today. Click any row to open the full story and everyday examples.
+        </p>
+      </div>
+
+      <div class="bg-white border border-sandstone rounded-2xl shadow-editorial overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-parchment/70 border-b border-sandstone text-xs font-cinzel uppercase tracking-wider text-charcoal">
+                <th class="py-3.5 px-4 sm:px-6">Legacy</th>
+                <th class="py-3.5 px-4 sm:px-6">Ancient Roman Version</th>
+                <th class="py-3.5 px-4 sm:px-6">Modern Equivalent Today</th>
+                <th class="py-3.5 px-4 sm:px-6">Why It Still Matters</th>
+              </tr>
+            </thead>
+            <tbody id="comparison-table-body" class="divide-y divide-sandstone/70 text-sm">
+              <!-- Populated dynamically via JavaScript -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="bg-parchment/70 border-t border-sandstone mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="font-cinzel font-bold text-sm tracking-wider text-charcoal">SPQR TO TODAY</span>
+        <span class="text-sandstone">|</span>
+        <span class="text-xs text-slateStone">8 Roman Legacies Shaping the Modern World</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <button
+          type="button"
+          onclick="openNeonModal()"
+          class="text-xs font-semibold text-crimson hover:text-crimson-dark underline underline-offset-4 cursor-pointer"
+        >
+          Neon SQL Schema
+        </button>
+        <a href="#" class="text-xs font-medium text-slateStone hover:text-charcoal">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       DEEP-DIVE EXHIBITION MODAL
+  ========================================================== -->
+  <div
+    id="legacy-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-charcoal/60 backdrop-blur-xs"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="bg-marble border border-sandstone rounded-2xl max-w-3xl w-full max-h-[92vh] flex flex-col shadow-2xl overflow-hidden animate-fade-up">
+      <!-- Modal Top Header -->
+      <div class="px-5 sm:px-7 py-4 sm:py-5 bg-travertine border-b border-sandstone flex items-start justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div id="modal-numeral" class="w-11 h-11 rounded-xl bg-crimson text-white font-cinzel font-bold text-lg flex items-center justify-center shrink-0">
+            I
+          </div>
+          <div>
+            <span id="modal-category" class="text-[11px] font-bold uppercase tracking-wider text-bronze-dark block">
+              Law &amp; Government
+            </span>
+            <h3 id="modal-title" class="font-playfair font-bold text-xl sm:text-2xl text-charcoal leading-snug">
+              Written Laws &amp; Fair Trials
+            </h3>
+          </div>
+        </div>
+        <button
+          type="button"
+          onclick="closeLegacyModal()"
+          class="p-2 rounded-xl text-slateStone hover:text-charcoal hover:bg-parchment transition-colors cursor-pointer"
+          aria-label="Close modal"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Scrollable Content -->
+      <div class="p-5 sm:p-7 overflow-y-auto space-y-6">
+        <!-- Exhibition Image & Historical Caption Banner -->
+        <figure class="bg-travertine border border-sandstone rounded-xl overflow-hidden">
+          <div id="modal-image-wrapper" class="relative aspect-16/9 sm:aspect-21/9 w-full bg-parchment overflow-hidden">
+            <!-- Image or fallback injected dynamically -->
+          </div>
+          <figcaption id="modal-image-caption" class="px-4 py-2.5 text-xs text-slateStone border-t border-sandstone/80 flex items-center gap-2">
+            <!-- Caption injected dynamically -->
+          </figcaption>
+        </figure>
+
+        <!-- Highlighted Latin Etymology Box -->
+        <div class="bg-bronze-light border border-bronze/30 rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-[11px] font-cinzel font-bold uppercase tracking-widest text-bronze-dark block">
+              Latin Root &amp; Plain-English Meaning
+            </span>
+            <div id="modal-latin" class="font-playfair italic font-semibold text-base sm:text-lg text-charcoal mt-0.5">
+              "Innocentia Donec Probetur Nocens" (Innocent until proven guilty)
+            </div>
+          </div>
+          <div id="modal-icon-container" class="w-12 h-12 rounded-xl bg-white border border-bronze/25 text-crimson flex items-center justify-center shrink-0">
+            <!-- SVG injected dynamically -->
+          </div>
+        </div>
+
+        <!-- Modal Interactive Tabs -->
+        <div class="flex flex-wrap gap-2 border-b border-sandstone pb-3" role="tablist">
+          <button
+            type="button"
+            data-modal-tab="story"
+            onclick="setModalTab('story')"
+            class="modal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-charcoal text-white"
+          >
+            The Full Story (Then &amp; Now)
+          </button>
+          <button
+            type="button"
+            data-modal-tab="mechanics"
+            onclick="setModalTab('mechanics')"
+            class="modal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-parchment text-charcoal hover:bg-sandstone/60"
+          >
+            How It Worked
+          </button>
+          <button
+            type="button"
+            data-modal-tab="examples"
+            onclick="setModalTab('examples')"
+            class="modal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-parchment text-charcoal hover:bg-sandstone/60"
+          >
+            Where You See It Today
+          </button>
+        </div>
+
+        <!-- Dynamic Tab Body -->
+        <div id="modal-tab-content" class="min-h-[210px]">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+      <!-- Modal Sequential Navigation Footer -->
+      <div class="px-5 sm:px-7 py-4 bg-travertine border-t border-sandstone flex items-center justify-between gap-3">
+        <button
+          type="button"
+          onclick="navigateModal(-1)"
+          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white border border-sandstone text-xs sm:text-sm font-semibold text-charcoal hover:border-crimson hover:text-crimson transition-colors cursor-pointer"
+        >
+          <span>&larr;</span>
+          <span>Previous Legacy</span>
+        </button>
+
+        <span id="modal-step-indicator" class="font-cinzel text-xs font-bold tracking-widest text-slateStone">
+          I OF VIII
+        </span>
+
+        <button
+          type="button"
+          onclick="navigateModal(1)"
+          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-crimson text-white text-xs sm:text-sm font-semibold hover:bg-crimson-dark transition-colors cursor-pointer"
+        >
+          <span>Next Legacy</span>
+          <span>&rarr;</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       DEVELOPER NEON POSTGRESQL SCHEMA MODAL
+  ========================================================== -->
+  <div
+    id="neon-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-charcoal/60 backdrop-blur-xs"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="neon-modal-title"
+  >
+    <div class="bg-marble border border-sandstone rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden animate-fade-up">
+      <div class="px-5 sm:px-7 py-4 bg-travertine border-b border-sandstone flex items-center justify-between">
+        <div>
+          <span class="text-[11px] font-cinzel font-bold uppercase tracking-widest text-bronze-dark block">
+            Neon Serverless Postgres Integration
+          </span>
+          <h3 id="neon-modal-title" class="font-playfair font-bold text-xl text-charcoal">
+            PostgreSQL Schema &amp; Seed Script
+          </h3>
+        </div>
+        <button
+          type="button"
+          onclick="closeNeonModal()"
+          class="p-2 rounded-xl text-slateStone hover:text-charcoal hover:bg-parchment transition-colors cursor-pointer"
+          aria-label="Close Neon SQL modal"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-7 overflow-y-auto space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-parchment/70 border border-sandstone rounded-xl p-4">
+          <p class="text-xs sm:text-sm text-slateStone">
+            Paste this SQL directly into your <strong class="text-charcoal">Neon SQL Editor</strong> to create the
+            <code class="px-1.5 py-0.5 rounded bg-white border border-sandstone text-xs font-mono text-crimson">roman_legacies</code>
+            table and load all 8 detailed records.
+          </p>
+          <button
+            id="copy-sql-btn"
+            type="button"
+            onclick="copyNeonSql()"
+            class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-crimson text-white text-xs sm:text-sm font-semibold hover:bg-crimson-dark transition-colors cursor-pointer"
+          >
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span id="copy-sql-label">Copy SQL to Clipboard</span>
+          </button>
+        </div>
+
+        <pre class="bg-[#1C1917] text-[#F5EFE6] rounded-xl p-4 sm:p-5 text-xs font-mono leading-relaxed overflow-x-auto border border-stone-800"><code id="neon-sql-code"></code></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       APPLICATION DATA & INTERACTIVE LOGIC (7th-Grade Level)
+  ========================================================== -->
+  <script>
+    /**
+     * Bespoke Museum-Style SVG Architectural & Historical Illustrations (Fallback if any image fails to load)
+     */
+    const LEGACY_FALLBACK_SVGS = {
+      1: `<svg viewBox="0 0 800 360" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="360" fill="#F3EDE2"/><rect x="40" y="32" width="720" height="296" rx="14" fill="none" stroke="#B48A3E" stroke-width="2" stroke-dasharray="6 6"/><g stroke="#8B2635" stroke-width="3" fill="#FAF7F2"><rect x="210" y="70" width="165" height="220" rx="6"/><rect x="425" y="70" width="165" height="220" rx="6"/></g><g stroke="#B48A3E" stroke-width="3" stroke-linecap="round"><line x1="240" y1="115" x2="345" y2="115"/><line x1="240" y1="145" x2="345" y2="145"/><line x1="240" y1="175" x2="325" y2="175"/><line x1="240" y1="205" x2="345" y2="205"/><line x1="240" y1="235" x2="310" y2="235"/><line x1="455" y1="115" x2="560" y2="115"/><line x1="455" y1="145" x2="560" y2="145"/><line x1="455" y1="175" x2="540" y2="175"/><line x1="455" y1="205" x2="560" y2="205"/><line x1="455" y1="235" x2="525" y2="235"/></g><text x="400" y="314" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="15" font-weight="700" letter-spacing="4">LEX XII TABULARUM • CURIA JULIA</text></svg>`,
+      2: `<svg viewBox="0 0 800 360" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="360" fill="#F3EDE2"/><polygon points="180,120 400,48 620,120" fill="#FAF7F2" stroke="#8B2635" stroke-width="3.5"/><rect x="195" y="120" width="410" height="22" fill="#B48A3E" opacity="0.25" stroke="#8B2635" stroke-width="2.5"/><g fill="#FAF7F2" stroke="#8B2635" stroke-width="3"><rect x="220" y="142" width="26" height="128"/><rect x="285" y="142" width="26" height="128"/><rect x="350" y="142" width="26" height="128"/><rect x="424" y="142" width="26" height="128"/><rect x="489" y="142" width="26" height="128"/><rect x="554" y="142" width="26" height="128"/></g><rect x="170" y="270" width="460" height="22" rx="4" fill="#FAF7F2" stroke="#B48A3E" stroke-width="3"/><text x="400" y="324" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="15" font-weight="700" letter-spacing="4">SENATUS POPULUSQUE ROMANUS</text></svg>`,
+      3: `<svg viewBox="0 0 800 360" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="360" fill="#F3EDE2"/><path d="M160 280 L330 85 L470 85 L640 280 Z" fill="#FAF7F2" stroke="#8B2635" stroke-width="3.5"/><line x1="400" y1="85" x2="400" y2="280" stroke="#B48A3E" stroke-width="3" stroke-dasharray="12 10"/><g stroke="#B48A3E" stroke-width="2.5"><line x1="295" y1="125" x2="505" y2="125"/><line x1="255" y1="170" x2="545" y2="170"/><line x1="210" y1="222" x2="590" y2="222"/></g><rect x="645" y="165" width="44" height="95" rx="22" fill="#FAF7F2" stroke="#8B2635" stroke-width="3"/><text x="667" y="218" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="14" font-weight="700">M·I</text><text x="400" y="324" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="15" font-weight="700" letter-spacing="4">VIA APPIA • ROMAN PAVED HIGHWAY</text></svg>`,
+      4: `<svg viewBox="0 0 800 360" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="360" fill="#F3EDE2"/><rect x="90" y="64" width="620" height="18" fill="#FAF7F2" stroke="#8B2635" stroke-width="3"/><g fill="#FAF7F2" stroke="#8B2635" stroke-width="3"><path d="M120 275 V165 A65 65 0 0 1 250 165 V275 H215 V170 A30 30 0 0 0 155 170 V275 Z"/><path d="M275 275 V165 A65 65 0 0 1 405 165 V275 H370 V170 A30 30 0 0 0 310 170 V275 Z"/><path d="M430 275 V165 A65 65 0 0 1 560 165 V275 H525 V170 A30 30 0 0 0 465 170 V275 Z"/><path d="M585 275 V165 A65 65 0 0 1 680 165 V275 H648 V170 A16 16 0 0 0 616 170 V275 Z"/></g><line x1="90" y1="96" x2="710" y2="96" stroke="#B48A3E" stroke-width="3"/><text x="400" y="324" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="15" font-weight="700" letter-spacing="4">AQUA DUCTUS • PONT DU GARD ARCHES</text></svg>`,
+      5: `<svg viewBox="0 0 800 360" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="360" fill="#F3EDE2"/><path d="M180 275 A220 190 0 0 1 620 275 Z" fill="#FAF7F2" stroke="#8B2635" stroke-width="3.5"/><ellipse cx="400" cy="112" rx="46" ry="14" fill="#B48A3E" opacity="0.3" stroke="#8B2635" stroke-width="3"/><path d="M240 275 A160 135 0 0 1 560 275" fill="none" stroke="#B48A3E" stroke-width="2.5" stroke-dasharray="8 6"/><path d="M300 275 A100 85 0 0 1 500 275" fill="none" stroke="#B48A3E" stroke-width="2.5" stroke-dasharray="8 6"/><text x="400" y="324" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="15" font-weight="700" letter-spacing="4">OPUS CAEMENTICIUM • PANTHEON DOME</text></svg>`,
+      6: `<svg viewBox="0 0 800 360" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="360" fill="#F3EDE2"/><circle cx="400" cy="175" r="110" fill="#FAF7F2" stroke="#8B2635" stroke-width="3.5"/><circle cx="400" cy="175" r="88" fill="none" stroke="#B48A3E" stroke-width="2" stroke-dasharray="5 5"/><line x1="400" y1="175" x2="462" y2="115" stroke="#8B2635" stroke-width="4" stroke-linecap="round"/><circle cx="400" cy="175" r="7" fill="#B48A3E"/><text x="400" y="96" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="13" font-weight="700">XII</text><text x="486" y="180" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="13" font-weight="700">III</text><text x="400" y="264" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="13" font-weight="700">VI</text><text x="314" y="180" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="13" font-weight="700">IX</text><text x="400" y="324" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="15" font-weight="700" letter-spacing="4">KALENDARIUM • 365.25 SOLAR DAYS</text></svg>`,
+      7: `<svg viewBox="0 0 800 360" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="360" fill="#F3EDE2"/><rect x="145" y="58" width="510" height="220" rx="10" fill="#FAF7F2" stroke="#8B2635" stroke-width="3.5"/><rect x="163" y="74" width="474" height="188" rx="6" fill="none" stroke="#B48A3E" stroke-width="2"/><text x="400" y="158" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="48" font-weight="700" letter-spacing="10">A B C D E F G</text><text x="400" y="218" text-anchor="middle" fill="#B48A3E" font-family="Cinzel, serif" font-size="30" font-weight="700" letter-spacing="8">S P Q R • M M X X V I</text><text x="400" y="324" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="15" font-weight="700" letter-spacing="4">LINGUA LATINA • CAPITALIS MONUMENTALIS</text></svg>`,
+      8: `<svg viewBox="0 0 800 360" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg"><rect width="800" height="360" fill="#F3EDE2"/><path d="M195 75 H390 V268 H195 A14 14 0 0 1 181 254 V89 A14 14 0 0 1 195 75 Z" fill="#FAF7F2" stroke="#8B2635" stroke-width="3.5"/><path d="M605 75 H410 V268 H605 A14 14 0 0 0 619 254 V89 A14 14 0 0 0 605 75 Z" fill="#FAF7F2" stroke="#8B2635" stroke-width="3.5"/><line x1="400" y1="72" x2="400" y2="272" stroke="#B48A3E" stroke-width="4"/><g stroke="#B48A3E" stroke-width="2.5" stroke-linecap="round"><line x1="222" y1="115" x2="362" y2="115"/><line x1="222" y1="145" x2="362" y2="145"/><line x1="222" y1="175" x2="340" y2="175"/><line x1="222" y1="205" x2="362" y2="205"/><line x1="438" y1="115" x2="578" y2="115"/><line x1="438" y1="145" x2="578" y2="145"/><line x1="438" y1="175" x2="555" y2="175"/><line x1="438" y1="205" x2="578" y2="205"/></g><text x="400" y="324" text-anchor="middle" fill="#8B2635" font-family="Cinzel, serif" font-size="15" font-weight="700" letter-spacing="4">CODEX &amp; ACTA DIURNA • BOUND BOOKS &amp; NEWS</text></svg>`
+    };
+
+    /**
+     * Seamless image error handlers that swap any failed image with a bespoke museum SVG
+     */
+    function handleLegacyImageFallback(imgEl, legacyId) {
+      const container = imgEl.parentElement;
+      if (container && LEGACY_FALLBACK_SVGS[legacyId]) {
+        container.innerHTML = LEGACY_FALLBACK_SVGS[legacyId];
+      }
+    }
+
+    function handleHeroImageFallback(imgEl) {
+      const container = imgEl.parentElement;
+      if (container) {
+        container.innerHTML = LEGACY_FALLBACK_SVGS[5];
+      }
+    }
+
+    /**
+     * Complete dataset for the 8 Roman Legacies written at a clear, engaging 7th-grade reading level
+     */
+    const ROMAN_LEGACIES = [
+      {
+        id: 1,
+        romanNumeral: 'I',
+        title: 'Written Laws & Fair Trials',
+        category: 'Law & Government',
+        imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Curia_Julia_from_Forum_Romanum.jpg/960px-Curia_Julia_from_Forum_Romanum.jpg',
+        imageAlt: 'The Curia Julia Senate House in the Roman Forum where laws were debated and posted',
+        imageCaption: 'The Curia Julia in the Roman Forum, where lawmakers debated and posted public laws for citizens.',
+        latinTerm: '"Innocentia Donec Probetur Nocens" (Innocent until proven guilty)',
+        tableAncient: 'Twelve bronze law tablets hung in public; accused people got a trial and a lawyer.',
+        tableModern: 'Written constitutions, clear law books, and fair trials with evidence.',
+        tableMatter: 'Protects ordinary citizens from unfair punishments and keeps rules the same for everyone.',
+        ancientSummary:
+          'Before Rome wrote its laws down, wealthy judges could make up punishments on the spot, which was unfair to regular citizens. In 450 BC, Romans carved their laws onto twelve bronze tablets and hung them in the main public square so everyone could read the exact same rules. They also created the idea that a person accused of a crime is innocent until proven guilty, and allowed citizens to hire lawyers to defend them in court.',
+        modernSummary:
+          'Today, almost every democracy—including the United States—uses written constitutions and law books so the rules apply equally to everyone, from regular citizens to government leaders. When someone goes to court today, a prosecutor has to show real evidence to prove they broke the law, and the accused person gets a defense lawyer and a fair trial.',
+        deepDiveAncient: [
+          'In the early days of Rome, regular working people (called plebeians) were frustrated because wealthy judges kept the laws secret in their heads. If a rich person and a regular citizen committed the same mistake, the regular citizen often got a much harsher punishment. To stop this unfairness, Romans wrote down the Law of the Twelve Tables in 450 BC and displayed the bronze plaques right in the Roman Forum, the city’s busiest public plaza.',
+          'Over the next several hundred years, Roman legal thinkers improved their court system even further. They decided that nobody should be punished based only on rumors or guesses—instead, the person making the accusation had to prove it with solid facts. Later, Emperor Justinian gathered more than 900 years of Roman laws into one organized collection called the Body of Civil Law, making justice easier to understand across the empire.'
+        ],
+        deepDiveModern: [
+          'Every time you hear about the U.S. Constitution, state laws, or a courtroom trial on the news, you are seeing Roman legal ideas in action. Countries across Europe, North America, and South America built their modern legal systems directly on Rome’s rulebook. Just like in Ancient Rome, modern laws are printed and posted online so any citizen can look up their rights.',
+          'Even the words modern lawyers and judges say in court come straight from Rome. Phrases like "subpoena" (a court order to appear), "alibi" (proof you were somewhere else), and "pro bono" (free legal help) are pure Latin. Most importantly, Rome’s belief that every person deserves equal protection under written laws remains the foundation of fair justice today.'
+        ],
+        howItWorked: [
+          'Lawmakers engraved the rules onto twelve large bronze tablets so judges could never secretly change the words.',
+          'Every citizen had the right to walk into the public square, read the laws, and know the exact penalty for breaking them.',
+          'Accused citizens could bring witnesses and hire trained speakers—early versions of defense lawyers—to tell their side of the story.',
+          'Judges separated the facts of what happened from what the written law said, keeping trials organized and fair.'
+        ],
+        modernExamples: [
+          {
+            lead: 'The U.S. Constitution & Bill of Rights:',
+            detail: 'Written public rules that limit what leaders can do and protect citizens’ rights, just like the Twelve Tables.'
+          },
+          {
+            lead: 'Innocent Until Proven Guilty:',
+            detail: 'In modern criminal courts, a jury cannot convict someone unless the prosecution proves guilt beyond a reasonable doubt.'
+          },
+          {
+            lead: 'Contracts & Property Deeds:',
+            detail: 'When your family signs a lease for an apartment or a deed to buy a house, you are using legal paperwork invented by Roman lawyers.'
+          },
+          {
+            lead: 'Latin Courtroom Words:',
+            detail: 'Everyday legal terms like "affidavit," "alias," "versus," and "verdict" come directly from Ancient Roman courts.'
+          }
+        ],
+        svgIcon: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14M5 7l-3 6h6l-3-6zM19 7l-3 6h6l-3-6zM8 21h8"/></svg>`
+      },
+      {
+        id: 2,
+        romanNumeral: 'II',
+        title: 'Representative Republic & Veto Power',
+        category: 'Law & Government',
+        imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Forum_Romanum_Rom.jpg/960px-Forum_Romanum_Rom.jpg',
+        imageAlt: 'Ruins of the Roman Forum, the civic center of the Roman Republic',
+        imageCaption: 'The Roman Forum served as the civic heart of the Roman Republic where citizens voted and leaders debated.',
+        latinTerm: '"Res Publica" (Public affairs) & "Veto" (I forbid)',
+        tableAncient: 'Citizens voted for Senate leaders and Tribunes who could shout "Veto!" to block bad laws.',
+        tableModern: 'Elected Congress, the U.S. Senate, presidential vetoes, and term limits.',
+        tableMatter: 'Stops any single leader from becoming an all-powerful king or dictator.',
+        ancientSummary:
+          'After kicking out a cruel king in 509 BC, Romans decided no single person should ever hold total power again. They created a republic where citizens voted for leaders to speak for them in a lawmaking group called the Senate. To stop any leader from becoming a dictator, Rome split power among different offices and gave top officials the right to say "Veto!" ("I forbid it!") to block a bad law.',
+        modernSummary:
+          'Modern democracies borrowed Rome’s blueprint for sharing power instead of having a king. In the United States, voters elect representatives to Congress—including a Senate named directly after Rome’s—and the President can veto bills passed by lawmakers, while courts and Congress can check the President’s power right back.',
+        deepDiveAncient: [
+          'Romans hated the idea of being ruled by a king so much that they built a government where power was deliberately split into pieces. Instead of one ruler, citizens elected two leaders called Consuls every year. Because both Consuls had equal authority, either one could block the other’s decisions, and both had to step down after twelve months.',
+          'Regular citizens also elected special protectors called Tribunes of the Plebs. If the wealthy Senate tried to pass a law that hurt everyday workers, a Tribune could stand up and shout "Veto!"—which is Latin for "I forbid!"—and immediately stop the law in its tracks. This system of checks and balances kept Rome’s republic strong for nearly 500 years.'
+        ],
+        deepDiveModern: [
+          'When America’s Founders sat down in 1787 to design the United States government, they studied Ancient Rome closely. They wanted a government where citizens voted for leaders rather than obeying a king, so they created a representative republic—taken straight from the Latin words "Res Publica," meaning "the public’s business."',
+          'Today, you can see Rome’s fingerprints all over Washington, D.C. The upper house of Congress is called the Senate, its building sits on Capitol Hill (named after Rome’s Capitoline Hill), and the President uses the Roman power of the veto whenever they reject a bill passed by Congress.'
+        ],
+        howItWorked: [
+          'Citizens gathered in public assemblies to cast votes for leaders who represented their neighborhoods and classes.',
+          'Two Consuls shared the top executive job at the same time so neither person could take over the government alone.',
+          'Strict one-year term limits forced leaders to return to regular life after their service ended.',
+          'Tribunes of the Plebs used the power of "Veto" to cancel unfair laws before they could harm ordinary families.'
+        ],
+        modernExamples: [
+          {
+            lead: 'The United States Senate:',
+            detail: 'Both the name "Senate" and the idea of a group of lawmakers debating bills come directly from the Roman Republic.'
+          },
+          {
+            lead: 'Presidential & Governor Vetoes:',
+            detail: 'When a President refuses to sign a bill into law, they are exercising the exact same "veto" power used in Rome.'
+          },
+          {
+            lead: 'Checks & Balances:',
+            detail: 'Splitting government into executive, legislative, and judicial branches mirrors Rome’s mixed constitution.'
+          },
+          {
+            lead: 'Election Words:',
+            detail: 'The word "candidate" comes from "toga candida"—the bright white toga Roman politicians wore to stand out in a crowd.'
+          }
+        ],
+        svgIcon: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M4 10h16M6 10v8M10 10v8M14 10v8M18 10v8M3 18h18M2 21h20"/></svg>`
+      },
+      {
+        id: 3,
+        romanNumeral: 'III',
+        title: 'Paved Roads & Highway Networks',
+        category: 'Engineering & Cities',
+        imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Appian_Way_in_Rome.jpg/960px-Appian_Way_in_Rome.jpg',
+        imageAlt: 'Ancient stone paving blocks along the Appian Way in Rome',
+        imageCaption: 'Original flat volcanic paving stones of the Appian Way (Via Appia), built over 2,300 years ago.',
+        latinTerm: '"Via Appia" (The Appian Way) & "Miliarium" (Milestone)',
+        tableAncient: '50,000+ miles of layered stone roads with curved drainage and stone milestones.',
+        tableModern: 'Interstate highways, crowned asphalt roads, storm drains, and mile markers.',
+        tableMatter: 'Connects distant cities safely for fast travel, shipping, and emergency response.',
+        ancientSummary:
+          'To move soldiers, messengers, and trade wagons quickly across a huge empire, Roman engineers built over 50,000 miles of stone-paved roads. Instead of just flattening dirt, they dug deep trenches and layered crushed stone, gravel, and heavy flat paving slabs on top, curving the center slightly so rainwater drained into side ditches. They also placed stone "milestones" every 1,000 paces to tell travelers how far they were from Rome.',
+        modernSummary:
+          'Modern interstate highways follow the exact same engineering playbook—layered foundations, crowned surfaces for water drainage, and numbered mile markers along the shoulder. In fact, many major highways across Europe today are built directly on top of the original straight paths laid down by Roman road builders 2,000 years ago.',
+        deepDiveAncient: [
+          'Before Rome, most roads were muddy dirt tracks that turned into swamps whenever it rained, trapping wagons for weeks. Roman army engineers solved this problem by building roads like long, flat walls buried in the ground. Using a wooden cross-tool with hanging weights called a groma, surveyors mapped out laser-straight routes across valleys, forests, and hills.',
+          'Workers dug a trench three to four feet deep and packed it with four separate layers: big boulders at the bottom for strength, crushed stones in the middle, gravel cement above that, and tight-fitting flat paving stones on top. Because the road was slightly higher in the middle than at the edges, rain rolled right off into drainage ditches, keeping the road dry year-round.'
+        ],
+        deepDiveModern: [
+          'Next time you ride in a car on a highway, look closely at the road surface and the shoulder. Modern civil engineers still dig deep roadbeds, layer crushed gravel beneath concrete or asphalt, and slope the center slightly so puddles don’t cause cars to hydroplane—the exact same design Romans used on the Appian Way in 312 BC.',
+          'Even the little green mile-marker signs along interstate highways are a Roman invention. Romans planted tall carved stone pillars called "miliaria" every 1,000 double-steps (which is where our word "mile" comes from!) showing travelers the distance to the next town and to the Golden Milestone in the center of Rome.'
+        ],
+        howItWorked: [
+          'Surveyors used a sighting tool called a groma to keep roads straight for miles across rough countryside.',
+          'Builders stacked four layers of rock, gravel, and stone slabs so heavy wagons wouldn’t sink or create ruts.',
+          'The road surface was curved higher in the middle so rainwater drained quickly into ditches on both sides.',
+          'Carved stone milestones marked every 1,000 paces, alongside rest stops where messengers could swap tired horses.'
+        ],
+        modernExamples: [
+          {
+            lead: 'Interstate Highway System:',
+            detail: 'High-speed multi-lane roads linking cities across the country follow Rome’s blueprint for connected national highways.'
+          },
+          {
+            lead: 'Highway Mile Markers:',
+            detail: 'The numbered signs along highways and the word "mile" itself come from Roman stone "miliaria."'
+          },
+          {
+            lead: 'Curved Roads & Storm Gutters:',
+            detail: 'Neighborhood streets are sloped toward curb gutters so rainwater drains away instead of flooding the street.'
+          },
+          {
+            lead: 'European Highways on Roman Paths:',
+            detail: 'Major routes in Italy, France, Spain, and Britain—like Britain’s Watling Street—still follow original Roman roadbeds.'
+          }
+        ],
+        svgIcon: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19L9 5M20 19L15 5M12 7v2M12 12v2M12 17v2"/></svg>`
+      },
+      {
+        id: 4,
+        romanNumeral: 'IV',
+        title: 'Aqueducts & Indoor Plumbing',
+        category: 'Engineering & Cities',
+        imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/960px-Pont_du_Gard_BLS.jpg',
+        imageAlt: 'Three-tier stone arches of the Pont du Gard Roman aqueduct in southern France',
+        imageCaption: 'The three-tiered Pont du Gard aqueduct carried fresh mountain water across a deep valley using only gravity.',
+        latinTerm: '"Aqua Ductus" (Water channel) & "Cloaca Maxima" (Greatest Sewer)',
+        tableAncient: 'Gravity-fed stone water bridges, lead/clay pipes, public fountains, and underground sewers.',
+        tableModern: 'City water reservoirs, pressurized kitchen faucets, hot showers, and storm sewers.',
+        tableMatter: 'Brings clean drinking water into homes and keeps millions of city residents healthy.',
+        ancientSummary:
+          'Growing Roman cities needed millions of gallons of clean water every day for drinking, public baths, and fountains. Roman engineers built hundreds of miles of aqueducts—stone channels and towering arched bridges—tilted at a tiny, exact downward slope so gravity carried fresh mountain water straight into cities without any pumps. They also built massive underground sewers to wash dirty wastewater safely out of town.',
+        modernSummary:
+          'Every time you turn on a kitchen faucet, take a hot shower, or flush a toilet, you are using a system inspired by Roman water engineering. Modern cities still rely on gravity-fed reservoirs, pressurized underground water pipes, and hidden municipal sewer networks to keep millions of people healthy and clean.',
+        deepDiveAncient: [
+          'As Rome grew to over a million people, local wells and rivers became polluted and couldn’t supply enough water. Roman engineers solved this by tapping crystal-clear springs in hills up to 50 miles away. They built stone channels called aqueducts that sloped downward by just a few inches every hundred feet—steep enough for water to flow steadily, but gentle enough that it wouldn’t overflow.',
+          'Most of each aqueduct actually ran underground in covered stone tunnels to keep the water cool and clean, rising onto famous multi-level stone arches only when crossing deep valleys. Once inside the city, water flowed through lead and clay pipes into hundreds of free public fountains, bathhouses, and even wealthy homes, while the giant Cloaca Maxima sewer carried wastewater into the Tiber River.'
+        ],
+        deepDiveModern: [
+          'Modern cities like New York, Los Angeles, and Rome itself still bring fresh mountain water to millions of residents using long gravity-fed aqueducts built on the exact same math Roman surveyors used. Water towers on rooftops and hills create water pressure so clean water shoots out whenever you turn a handle.',
+          'Even the word "plumber" is a direct souvenir from Ancient Rome. Roman engineers made pressurized water pipes out of lead, which in Latin is called "plumbum" (that’s also why lead’s symbol on the periodic table is Pb). People who installed and fixed those pipes were called "plumbarii"—today’s plumbers!'
+        ],
+        howItWorked: [
+          'Engineers measured land elevations carefully so aqueduct channels tilted downward at a steady, gentle angle.',
+          'Covered underground tunnels protected clean mountain water from dirt, animals, and hot summer evaporation.',
+          'Settling basins trapped sand and pebbles before the water entered pressurized city distribution pipes.',
+          'Continuous flowing water flushed public toilets and drained into brick-lined underground storm sewers.'
+        ],
+        modernExamples: [
+          {
+            lead: 'Kitchen Faucets & Showers:',
+            detail: 'Pressurized indoor water pipes deliver clean water straight into homes and schools on demand.'
+          },
+          {
+            lead: 'City Aqueducts & Reservoirs:',
+            detail: 'New York City’s Catskill Aqueduct carries mountain water over 90 miles using Roman-style gravity flow.'
+          },
+          {
+            lead: 'Underground Storm Sewers:',
+            detail: 'Street grates and sewer tunnels carry rainwater and waste away from neighborhoods—Rome’s Cloaca Maxima still works today!'
+          },
+          {
+            lead: 'The Word "Plumber":',
+            detail: 'Comes straight from "plumbum," the Latin word for the lead pipes Romans used in their water systems.'
+          }
+        ],
+        svgIcon: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 10h18M6 10v9M12 10v9M18 10v9M6 14a3 3 0 0 1 6 0M12 14a3 3 0 0 1 6 0"/></svg>`
+      },
+      {
+        id: 5,
+        romanNumeral: 'V',
+        title: 'Volcanic Concrete & The Arch',
+        category: 'Engineering & Cities',
+        imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Rome_Pantheon_front.jpg/960px-Rome_Pantheon_front.jpg',
+        imageAlt: 'Front portico and concrete rotunda of the Roman Pantheon',
+        imageCaption: 'The Roman Pantheon features the world’s largest unreinforced concrete dome, standing for nearly 1,900 years.',
+        latinTerm: '"Opus Caementicium" (Roman concrete) & "Arcus" (Arch)',
+        tableAncient: 'Self-healing volcanic ash concrete poured into giant arches and the Pantheon dome.',
+        tableModern: 'Concrete skyscrapers, bridges, sidewalks, dams, and domed sports stadiums.',
+        tableMatter: 'Lets builders construct tall, wide, super-strong structures that last for generations.',
+        ancientSummary:
+          'Regular stone blocks were heavy, expensive, and hard to shape into big roofs. Romans solved this by mixing volcanic ash, lime, and seawater to invent a super-strong concrete that could even harden underwater and actually grew stronger over time. By pouring this concrete over wooden frames, they mastered rounded arches and giant domes—like the Pantheon in Rome, which still has the world’s largest unreinforced concrete dome.',
+        modernSummary:
+          'Concrete is the most widely used building material on Earth today, forming our skyscrapers, bridges, sidewalks, and dams. Engineers still use Roman-style arches to hold up heavy bridges and tunnels, and modern scientists are even studying ancient Roman volcanic concrete recipes to make today’s concrete last for centuries without cracking.',
+        deepDiveAncient: [
+          'Before Rome, builders had to haul giant stone blocks from quarries and balance flat stone beams across columns—which snapped if the gap was too wide. Roman builders discovered that mixing volcanic ash from near Mount Vesuvius with heated limestone and water created a pourable paste that hardened into artificial rock.',
+          'Because liquid concrete could be poured into any wooden mold, Romans unlocked the full power of the rounded arch and the curved dome. An arch pushes heavy weight outward and down into sturdy side walls rather than letting it sag in the middle. Using this trick, Romans built the 50,000-seat Colosseum and the Pantheon’s 142-foot-wide concrete dome, which still stands without a single steel rod inside it.'
+        ],
+        deepDiveModern: [
+          'Look around almost any modern town and you will see Roman concrete and arches everywhere—from concrete sidewalks, skateparks, and highway overpasses to massive Hoover-style dams and sports arenas. Modern stadiums with numbered entry tunnels and bowl seating are direct descendants of Rome’s Colosseum.',
+          'Even more exciting, materials scientists recently solved why 2,000-year-old Roman harbor walls haven’t crumbled in ocean waves. Roman concrete contains tiny white chunks of reactive lime; when rainwater seeps into a tiny crack, the lime dissolves and seals the crack shut automatically. Engineers today are copying this ancient recipe to build eco-friendly, self-healing concrete!'
+        ],
+        howItWorked: [
+          'Builders mixed volcanic ash (pozzolana), quicklime, rubble, and water into a thick, pourable concrete.',
+          'Carpenters built curved wooden molds, poured the concrete inside, and removed the wood once it hardened.',
+          'Rounded arches directed heavy roof weight sideways into thick piers instead of crushing the open space below.',
+          'For the Pantheon dome, builders used heavy rock at the bottom and lightweight volcanic pumice near the top.'
+        ],
+        modernExamples: [
+          {
+            lead: 'Sidewalks, Bridges & Skyscrapers:',
+            detail: 'Concrete is the #1 human-made building material in the world today, poured into molds just like in Rome.'
+          },
+          {
+            lead: 'Sports Stadiums:',
+            detail: 'Modern football and soccer arenas copy the Colosseum’s oval bowl shape and fast exit tunnels.'
+          },
+          {
+            lead: 'Arch Bridges & Tunnels:',
+            detail: 'Subway tunnels and stone or concrete arch bridges use Rome’s curved weight-spreading geometry.'
+          },
+          {
+            lead: 'Self-Healing Concrete Research:',
+            detail: 'Modern scientists are adding Roman-style lime chunks to new concrete so cracks heal themselves in the rain.'
+          }
+        ],
+        svgIcon: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M4 20V11a8 8 0 0 1 16 0v9M9 20v-6a3 3 0 0 1 6 0v6"/></svg>`
+      },
+      {
+        id: 6,
+        romanNumeral: 'VI',
+        title: 'The 365-Day Calendar & Leap Year',
+        category: 'Language, Time & News',
+        imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sundial_in_Pompeii.jpg/960px-Sundial_in_Pompeii.jpg',
+        imageAlt: 'Carved stone Roman sundial in the ancient city of Pompeii',
+        imageCaption: 'An ancient stone sundial in Pompeii used to track hours and seasonal changes alongside the Roman calendar.',
+        latinTerm: '"Calendarium" (Account book) & "Iulius / Augustus" (July and August)',
+        tableAncient: 'Julius Caesar’s 365-day solar calendar with 12 months and a leap day every 4 years.',
+        tableModern: 'The 12-month calendar on our walls and phones, including February 29 leap years.',
+        tableMatter: 'Keeps school years, seasons, holidays, and global schedules lined up with the Earth’s orbit.',
+        ancientSummary:
+          'Early Roman calendars were a mess—they only had 355 days, so the seasons drifted out of sync and farmers didn’t know when to plant crops. In 45 BC, Julius Caesar worked with astronomers to create the Julian Calendar with 365 days divided into 12 months, plus one extra leap day every four years to keep the calendar lined up with Earth’s trip around the Sun.',
+        modernSummary:
+          'Your wall calendar and phone clock run on a slightly tweaked version of Caesar’s system called the Gregorian calendar. We still use Rome’s 12-month structure, add February 29 every four years, and call the seventh and eighth months July (after Julius Caesar) and August (after Emperor Augustus).',
+        deepDiveAncient: [
+          'Before Julius Caesar took charge, Rome’s calendar was based on moon cycles and was ten days shorter than a real solar year. Politicians were supposed to add extra days every few years to fix it, but they often forgot—or secretly added months to keep their friends in office longer! By 46 BC, spring festivals were happening in the middle of winter.',
+          'Caesar invited Sosigenes, a brilliant astronomer from Alexandria, Egypt, to fix the calendar once and for all. Together they switched Rome to a 365-day solar calendar divided into 12 months. Because Earth actually takes 365 and a quarter days to orbit the Sun, they added one extra "leap day" every four years so the seasons would stay locked in place.'
+        ],
+        deepDiveModern: [
+          'Over 1,500 years later, astronomers noticed Caesar’s calendar was off by just 11 minutes a year, which had slowly shifted the calendar by ten days. In 1582, Pope Gregory XIII made a tiny adjustment—skipping leap years on century years not divisible by 400—creating the Gregorian calendar used almost everywhere on Earth today.',
+          'Even with that small tweak, 99% of the calendar on your classroom wall is pure Ancient Rome. Every single month name comes from Latin: January is named after Janus (the Roman god of doorways), March after Mars, July after Julius Caesar, and August after Emperor Augustus. Even the word "calendar" comes from "Kalendae," the Roman word for the first day of the month!'
+        ],
+        howItWorked: [
+          'Astronomers measured Earth’s exact 365.25-day trip around the Sun instead of counting shorter lunar months.',
+          'To catch up with the seasons in 46 BC, Caesar made that transition year 445 days long—called the "Year of Confusion."',
+          'The year was split into 12 standardized months lasting 30 or 31 days (with 28 days in February).',
+          'Adding one extra leap day every four years prevented holidays and planting seasons from drifting.'
+        ],
+        modernExamples: [
+          {
+            lead: 'All 12 Month Names:',
+            detail: 'From January to December ("Decem" meant ten in Rome’s original 10-month count), every month name is Latin.'
+          },
+          {
+            lead: 'February 29 Leap Years:',
+            detail: 'Adding an extra day every four years is the exact mathematical rule Julius Caesar introduced in 45 BC.'
+          },
+          {
+            lead: 'July & August:',
+            detail: 'Named directly after Roman leaders Julius Caesar and Caesar Augustus.'
+          },
+          {
+            lead: 'Global Business & School Schedules:',
+            detail: 'Airlines, banks, and schools worldwide coordinate dates using Rome’s 365-day calendar framework.'
+          }
+        ],
+        svgIcon: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>`
+      },
+      {
+        id: 7,
+        romanNumeral: 'VII',
+        title: 'The Latin Alphabet & English Words',
+        category: 'Language, Time & News',
+        imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Trajan_inscription.jpg/960px-Trajan_inscription.jpg',
+        imageAlt: 'Chiseled Roman capital letters on the base of Trajan’s Column in Rome',
+        imageCaption: 'Chiseled Roman capital letters on Trajan’s Column—the direct ancestor of modern printed alphabets.',
+        latinTerm: '"Lingua Latina" (The Latin language)',
+        tableAncient: 'Carved 23-letter Roman alphabet and spoken Latin spread across Western Europe.',
+        tableModern: 'Our 26-letter alphabet, 60% of English words, Spanish/French/Italian, and science names.',
+        tableMatter: 'Allows billions of people to read, write, and share medical and scientific terms globally.',
+        ancientSummary:
+          'As Roman soldiers, merchants, and lawmakers traveled across Europe, they spread their language—Latin—and their crisp capital letters carved into stone monuments. Even after the Roman Empire fell, scholars, doctors, and scientists kept using Latin as a shared international language for over a thousand years.',
+        modernSummary:
+          'The 26-letter alphabet you are reading right now is the Roman alphabet, and roughly 60% of all English words come from Latin roots—including everyday words like "animal," "family," "video," and "library." Plus, languages like Spanish, French, Italian, and Portuguese all grew directly out of spoken Latin, and doctors and scientists still use Latin names for human bones and animal species.',
+        deepDiveAncient: [
+          'Romans borrowed early letter shapes from their neighbors, the Etruscans and Greeks, and reshaped them into the clean, bold capital letters we still recognize on monuments today. Stonecutters added tiny flat feet—called serifs—at the ends of letters so their chisels wouldn’t accidentally crack the marble.',
+          'While educated Romans wrote formal Classical Latin, everyday soldiers, shopkeepers, and farmers spoke a lively, casual version called Vulgar Latin. As Rome ruled Spain, France, Italy, Portugal, and Romania for centuries, local people blended Vulgar Latin with their own accents, slowly turning it into brand-new languages.'
+        ],
+        deepDiveModern: [
+          'Today, the Roman alphabet is the most widely used writing system on planet Earth—used not only for English, Spanish, and French, but for over 100 languages worldwide. Over 900 million people speak Romance languages (languages descended from Rome), and English speakers use thousands of Latin root words every single day without realizing it.',
+          'Latin also lives on in science class and at the doctor’s office. Because Latin doesn’t change anymore, scientists around the world use Latin names—like Tyrannosaurus rex ("tyrant lizard king") or Homo sapiens ("wise human")—so a biologist in Tokyo and a student in Ohio know they are talking about the exact same species.'
+        ],
+        howItWorked: [
+          'Roman stonecutters carved balanced, geometric capital letters that were easy to read from far away.',
+          'Later scribes added lowercase letters and split J, U, and W from I and V to create our modern 26-letter ABCs.',
+          'Spoken Latin evolved naturally in different provinces into Spanish, French, Italian, Portuguese, and Romanian.',
+          'Scholars preserved Latin in universities and science books so thinkers from different countries could understand each other.'
+        ],
+        modernExamples: [
+          {
+            lead: 'The 26-Letter Alphabet:',
+            detail: 'Every text message, book, and street sign in English uses the Roman alphabet.'
+          },
+          {
+            lead: '60% of English Vocabulary:',
+            detail: 'Words like "video" (I see), "audio" (I hear), "aquarium," "campus," and "extra" are pure Latin.'
+          },
+          {
+            lead: 'Romance Languages:',
+            detail: 'Spanish, French, Italian, Portuguese, and Romanian all grew directly out of spoken Roman Latin.'
+          },
+          {
+            lead: 'Science & Medical Names:',
+            detail: 'Animal species (Canis lupus) and human bones (femur, radius, cranium) still use Latin names worldwide.'
+          }
+        ],
+        svgIcon: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L10 4l6 16M6.5 14h7M18 11v9M16 11h4M16 20h4"/></svg>`
+      },
+      {
+        id: 8,
+        romanNumeral: 'VIII',
+        title: 'Bound Books & Daily News',
+        category: 'Language, Time & News',
+        imageUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg',
+        imageAlt: 'The Roman Colosseum, where major public announcements and event results were shared with citizens',
+        imageCaption: 'Major events at public landmarks like the Colosseum were reported daily on Rome’s Acta Diurna news boards.',
+        latinTerm: '"Codex" (Block of wood / bound book) & "Acta Diurna" (Daily Acts)',
+        tableAncient: 'Folded parchment pages bound between covers (the codex) and daily Forum news boards.',
+        tableModern: 'Hardcover books, school textbooks, page numbers, daily newspapers, and news feeds.',
+        tableMatter: 'Makes finding information fast and keeps citizens informed about what is happening in their community.',
+        ancientSummary:
+          'For centuries, reading meant unrolling long, fragile papyrus scrolls with both hands, which made it hard to flip back and find a specific page. Romans popularized the "codex"—stacking folded sheets of parchment or papyrus and stitching them together inside a protective cover—and also posted daily stone or metal news bulletins called the Acta Diurna in public squares to share government news, trial results, and sports scores.',
+        modernSummary:
+          'Every hardcover novel, school textbook, and notebook you flip through is a Roman codex, designed so you can easily turn pages and bookmark your spot. Meanwhile, Rome’s daily public news boards were the earliest ancestors of modern newspapers and live online news feeds.',
+        deepDiveAncient: [
+          'Imagine trying to study for a test using a 30-foot-long paper scroll! You had to hold one end in your left hand, unroll with your right hand, and roll the whole thing back up when you finished. Romans popularized a much smarter design called the codex: folding durable parchment sheets into neat stacks, sewing them along one edge, and protecting them between wooden covers.',
+          'At the same time, Julius Caesar realized citizens needed to know what their government was doing. Starting in 59 BC, he ordered daily updates called the Acta Diurna ("Daily Acts") to be carved and posted in the Roman Forum. Crowds gathered each morning to read about new laws, big court trials, weddings, weather events, and chariot-race winners.'
+        ],
+        deepDiveModern: [
+          'The Roman codex was such a brilliant invention that its basic design hasn’t changed in nearly 2,000 years. Every library book, comic book, and spiral notebook you open uses hinged pages bound along a spine so you can jump straight to Chapter 5 or slip a bookmark between pages. Even e-readers and tablets simulate turning codex pages!',
+          'Rome’s Acta Diurna also left its mark on how we get our news today. Scribes copied the daily Forum announcements and sent them by courier across the empire—creating the world’s first news network. In fact, the Latin word "diurnalis" (meaning daily) evolved directly into the English word "journal" and "journalism."'
+        ],
+        howItWorked: [
+          'Scribes wrote on both sides of sturdy parchment sheets, fitting twice as much writing into half the shelf space.',
+          'Sheets were folded into packets and stitched along a spine inside sturdy wooden or leather covers.',
+          'Readers could flip straight to any page with one hand instead of unrolling an entire scroll.',
+          'Official scribes posted the Acta Diurna daily in public squares so citizens could read verified community news.'
+        ],
+        modernExamples: [
+          {
+            lead: 'Textbooks & Hardcover Novels:',
+            detail: 'Every spine-bound book with numbered pages and a table of contents is a direct descendant of the Roman codex.'
+          },
+          {
+            lead: 'Digital E-Readers:',
+            detail: 'Kindles and digital PDF books still organize text into rectangular flip-style pages invented in Rome.'
+          },
+          {
+            lead: 'Daily Newspapers & News Feeds:',
+            detail: 'Rome’s Acta Diurna pioneered sharing daily headlines, court verdicts, and sports results with the public.'
+          },
+          {
+            lead: 'The Word "Journal":',
+            detail: 'Comes straight from "Acta Diurna" ("diurnalis" = daily), giving us journals and journalism.'
+          }
+        ],
+        svgIcon: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg>`
+      }
+    ];
+
+    /**
+     * Complete Neon PostgreSQL Schema & Seed Script (7th-Grade Reading Level + Image URLs)
+     */
+    const NEON_SQL_SCRIPT = `-- ============================================================================
+-- SPQR TO TODAY: Neon Serverless PostgreSQL Schema & Seed Data
+-- Run this script directly inside your Neon SQL Editor
+-- ============================================================================
+
+CREATE TABLE IF NOT EXISTS roman_legacies (
+  id SERIAL PRIMARY KEY,
+  roman_numeral VARCHAR(10) NOT NULL UNIQUE,
+  title VARCHAR(150) NOT NULL,
+  category VARCHAR(80) NOT NULL,
+  latin_term VARCHAR(180) NOT NULL,
+  image_url TEXT NOT NULL,
+  image_caption TEXT NOT NULL,
+  ancient_summary TEXT NOT NULL,
+  modern_summary TEXT NOT NULL,
+  deep_dive_ancient JSONB NOT NULL DEFAULT '[]'::jsonb,
+  deep_dive_modern JSONB NOT NULL DEFAULT '[]'::jsonb,
+  how_it_worked JSONB NOT NULL DEFAULT '[]'::jsonb,
+  modern_examples JSONB NOT NULL DEFAULT '[]'::jsonb,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+-- Index for fast category filtering
+CREATE INDEX IF NOT EXISTS idx_roman_legacies_category ON roman_legacies(category);
+
+-- Seed all 8 Roman Legacies (7th-grade reading level)
+INSERT INTO roman_legacies (
+  roman_numeral, title, category, latin_term, image_url, image_caption,
+  ancient_summary, modern_summary,
+  deep_dive_ancient, deep_dive_modern,
+  how_it_worked, modern_examples
+) VALUES
+(
+  'I',
+  'Written Laws & Fair Trials',
+  'Law & Government',
+  '"Innocentia Donec Probetur Nocens" (Innocent until proven guilty)',
+  'https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Curia_Julia_from_Forum_Romanum.jpg/960px-Curia_Julia_from_Forum_Romanum.jpg',
+  'The Curia Julia in the Roman Forum, where lawmakers debated and posted public laws for citizens.',
+  'Before Rome wrote its laws down, wealthy judges could make up punishments on the spot, which was unfair to regular citizens. In 450 BC, Romans carved their laws onto twelve bronze tablets and hung them in the main public square so everyone could read the exact same rules. They also created the idea that a person accused of a crime is innocent until proven guilty, and allowed citizens to hire lawyers to defend them in court.',
+  'Today, almost every democracy—including the United States—uses written constitutions and law books so the rules apply equally to everyone, from regular citizens to government leaders. When someone goes to court today, a prosecutor has to show real evidence to prove they broke the law, and the accused person gets a defense lawyer and a fair trial.',
+  '["In the early days of Rome, regular working people were frustrated because wealthy judges kept the laws secret in their heads. To stop this unfairness, Romans wrote down the Law of the Twelve Tables in 450 BC and displayed the bronze plaques right in the Roman Forum.", "Roman legal thinkers decided nobody should be punished based only on rumors—the accuser had to prove it with solid facts."]'::jsonb,
+  '["Every time you hear about the U.S. Constitution, state laws, or a courtroom trial on the news, you are seeing Roman legal ideas in action.", "Phrases like subpoena, alibi, and pro bono are pure Latin, and Rome''s belief in equal protection under written laws remains the foundation of fair justice today."]'::jsonb,
+  '["Lawmakers engraved the rules onto twelve large bronze tablets so judges could never secretly change the words.", "Every citizen had the right to walk into the public square, read the laws, and know the exact penalty for breaking them.", "Accused citizens could bring witnesses and hire defense lawyers to tell their side of the story.", "Judges separated the facts of what happened from what the written law said, keeping trials fair."]'::jsonb,
+  '[{"lead": "The U.S. Constitution & Bill of Rights:", "detail": "Written public rules that protect citizens'' rights, just like the Twelve Tables."}, {"lead": "Innocent Until Proven Guilty:", "detail": "In modern courts, a jury cannot convict someone unless the prosecution proves guilt with evidence."}, {"lead": "Contracts & Property Deeds:", "detail": "Signing an apartment lease or house deed uses legal paperwork invented by Roman lawyers."}, {"lead": "Latin Courtroom Words:", "detail": "Terms like affidavit, alias, versus, and verdict come directly from Roman courts."}]'::jsonb
+),
+(
+  'II',
+  'Representative Republic & Veto Power',
+  'Law & Government',
+  '"Res Publica" (Public affairs) & "Veto" (I forbid)',
+  'https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Forum_Romanum_Rom.jpg/960px-Forum_Romanum_Rom.jpg',
+  'The Roman Forum served as the civic heart of the Roman Republic where citizens voted and leaders debated.',
+  'After kicking out a cruel king in 509 BC, Romans decided no single person should ever hold total power again. They created a republic where citizens voted for leaders to speak for them in a lawmaking group called the Senate. To stop any leader from becoming a dictator, Rome split power among different offices and gave top officials the right to say "Veto!" ("I forbid it!") to block a bad law.',
+  'Modern democracies borrowed Rome''s blueprint for sharing power instead of having a king. In the United States, voters elect representatives to Congress—including a Senate named directly after Rome''s—and the President can veto bills passed by lawmakers, while courts and Congress can check the President''s power right back.',
+  '["Romans hated the idea of being ruled by a king so much that they elected two leaders called Consuls every year, each able to block the other.", "Regular citizens elected Tribunes of the Plebs who could shout Veto! (I forbid!) to immediately stop unfair laws."]'::jsonb,
+  '["America''s Founders studied Rome closely when designing the U.S. Constitution, creating a representative republic from Res Publica.", "Today, the U.S. Senate, Capitol Hill, and the President''s veto power come straight from Rome''s government."]'::jsonb,
+  '["Citizens gathered in public assemblies to cast votes for leaders who represented them.", "Two Consuls shared the top executive job so neither person could take over alone.", "Strict one-year term limits forced leaders to step down after their service ended.", "Tribunes of the Plebs used Veto power to cancel unfair laws before they harmed families."]'::jsonb,
+  '[{"lead": "The United States Senate:", "detail": "Named directly after Rome''s lawmaking Senate."}, {"lead": "Presidential & Governor Vetoes:", "detail": "Refusing to sign a bill into law uses the exact Veto power created in Rome."}, {"lead": "Checks & Balances:", "detail": "Splitting government into three branches mirrors Rome''s shared-power constitution."}, {"lead": "Election Words:", "detail": "Candidate comes from toga candida, the bright white toga worn by Roman office-seekers."}]'::jsonb
+),
+(
+  'III',
+  'Paved Roads & Highway Networks',
+  'Engineering & Cities',
+  '"Via Appia" (The Appian Way) & "Miliarium" (Milestone)',
+  'https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Appian_Way_in_Rome.jpg/960px-Appian_Way_in_Rome.jpg',
+  'Original flat volcanic paving stones of the Appian Way (Via Appia), built over 2,300 years ago.',
+  'To move soldiers, messengers, and trade wagons quickly across a huge empire, Roman engineers built over 50,000 miles of stone-paved roads. Instead of just flattening dirt, they dug deep trenches and layered crushed stone, gravel, and heavy flat paving slabs on top, curving the center slightly so rainwater drained into side ditches. They also placed stone "milestones" every 1,000 paces to tell travelers how far they were from Rome.',
+  'Modern interstate highways follow the exact same engineering playbook—layered foundations, crowned surfaces for water drainage, and numbered mile markers along the shoulder. In fact, many major highways across Europe today are built directly on top of the original straight paths laid down by Roman road builders 2,000 years ago.',
+  '["Using a sighting tool called a groma, Roman surveyors mapped out laser-straight routes across valleys and hills.", "Workers dug deep trenches and packed four layers of boulders, crushed stone, gravel, and flat paving slabs curved so rain drained into ditches."]'::jsonb,
+  '["Modern highway engineers still dig deep roadbeds, layer crushed gravel beneath asphalt, and slope the center for water drainage.", "Green mile-marker signs along interstate highways copy Roman stone miliaria placed every 1,000 double-steps."]'::jsonb,
+  '["Surveyors used a groma tool to keep roads straight for miles across rough countryside.", "Builders stacked four layers of rock and gravel so heavy wagons wouldn''t sink.", "The road surface curved higher in the middle so rainwater drained into side ditches.", "Carved stone milestones marked every 1,000 paces alongside horse-relay rest stops."]'::jsonb,
+  '[{"lead": "Interstate Highway System:", "detail": "High-speed connected highways linking distant cities follow Rome''s road blueprint."}, {"lead": "Highway Mile Markers:", "detail": "Numbered signs along highways and the word mile come from Roman stone miliaria."}, {"lead": "Curved Roads & Storm Gutters:", "detail": "Neighborhood streets slope toward curb gutters so rain drains away quickly."}, {"lead": "European Highways on Roman Paths:", "detail": "Major routes in Italy, France, Spain, and Britain still follow original Roman roadbeds."}]'::jsonb
+),
+(
+  'IV',
+  'Aqueducts & Indoor Plumbing',
+  'Engineering & Cities',
+  '"Aqua Ductus" (Water channel) & "Cloaca Maxima" (Greatest Sewer)',
+  'https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pont_du_Gard_BLS.jpg/960px-Pont_du_Gard_BLS.jpg',
+  'The three-tiered Pont du Gard aqueduct carried fresh mountain water across a deep valley using only gravity.',
+  'Growing Roman cities needed millions of gallons of clean water every day for drinking, public baths, and fountains. Roman engineers built hundreds of miles of aqueducts—stone channels and towering arched bridges—tilted at a tiny, exact downward slope so gravity carried fresh mountain water straight into cities without any pumps. They also built massive underground sewers to wash dirty wastewater safely out of town.',
+  'Every time you turn on a kitchen faucet, take a hot shower, or flush a toilet, you are using a system inspired by Roman water engineering. Modern cities still rely on gravity-fed reservoirs, pressurized underground water pipes, and hidden municipal sewer networks to keep millions of people healthy and clean.',
+  '["Roman engineers tapped fresh springs up to 50 miles away and built stone channels tilted downward by just a few inches every hundred feet.", "Most aqueducts ran underground in covered tunnels, rising onto famous stone arches across valleys before feeding fountains, baths, and the Cloaca Maxima sewer."]'::jsonb,
+  '["Cities like New York and Rome still bring mountain water to millions of residents using long gravity-fed aqueducts.", "Even the word plumber comes from plumbum, the Latin word for the lead pipes Romans used in their water mains."]'::jsonb,
+  '["Engineers measured land elevations so aqueduct channels tilted downward at a steady slope.", "Covered underground tunnels kept mountain water cool and clean.", "Settling basins trapped sand before water entered pressurized city pipes.", "Flowing water flushed public toilets and drained into underground storm sewers."]'::jsonb,
+  '[{"lead": "Kitchen Faucets & Showers:", "detail": "Pressurized indoor pipes deliver clean water into homes on demand."}, {"lead": "City Aqueducts & Reservoirs:", "detail": "New York City''s Catskill Aqueduct carries mountain water using Roman-style gravity flow."}, {"lead": "Underground Storm Sewers:", "detail": "Street grates and sewer tunnels carry waste away—Rome''s Cloaca Maxima still works today!"}, {"lead": "The Word Plumber:", "detail": "Comes straight from plumbum, the Latin word for lead pipes."}]'::jsonb
+),
+(
+  'V',
+  'Volcanic Concrete & The Arch',
+  'Engineering & Cities',
+  '"Opus Caementicium" (Roman concrete) & "Arcus" (Arch)',
+  'https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Rome_Pantheon_front.jpg/960px-Rome_Pantheon_front.jpg',
+  'The Roman Pantheon features the world''s largest unreinforced concrete dome, standing for nearly 1,900 years.',
+  'Regular stone blocks were heavy, expensive, and hard to shape into big roofs. Romans solved this by mixing volcanic ash, lime, and seawater to invent a super-strong concrete that could even harden underwater and actually grew stronger over time. By pouring this concrete over wooden frames, they mastered rounded arches and giant domes—like the Pantheon in Rome, which still has the world''s largest unreinforced concrete dome.',
+  'Concrete is the most widely used building material on Earth today, forming our skyscrapers, bridges, sidewalks, and dams. Engineers still use Roman-style arches to hold up heavy bridges and tunnels, and modern scientists are even studying ancient Roman volcanic concrete recipes to make today''s concrete last for centuries without cracking.',
+  '["Roman builders mixed volcanic ash from near Mount Vesuvius with quicklime and seawater to create pourable artificial stone.", "Rounded arches pushed heavy roof weight outward into thick walls, letting Romans build the Colosseum and the Pantheon''s 142-foot dome."]'::jsonb,
+  '["Concrete is the #1 human-made building material today, forming sidewalks, bridges, dams, and Colosseum-style sports stadiums.", "Scientists recently discovered Roman lime chunks seal micro-cracks automatically when wet, inspiring new self-healing concrete."]'::jsonb,
+  '["Builders mixed volcanic ash, quicklime, rubble, and water into pourable concrete.", "Carpenters built wooden molds, poured the concrete inside, and removed the wood once dry.", "Rounded arches directed heavy weight sideways into sturdy stone piers.", "Builders used heavy rock at the Pantheon''s base and lightweight pumice near the top."]'::jsonb,
+  '[{"lead": "Sidewalks, Bridges & Skyscrapers:", "detail": "Concrete is poured into molds around the world just like in Ancient Rome."}, {"lead": "Sports Stadiums:", "detail": "Modern arenas copy the Colosseum''s oval bowl shape and numbered exit tunnels."}, {"lead": "Arch Bridges & Tunnels:", "detail": "Subway tunnels and concrete arch bridges use Rome''s curved weight-spreading design."}, {"lead": "Self-Healing Concrete Research:", "detail": "Scientists are adding Roman-style lime chunks to new concrete so cracks heal in the rain."}]'::jsonb
+),
+(
+  'VI',
+  'The 365-Day Calendar & Leap Year',
+  'Language, Time & News',
+  '"Calendarium" (Account book) & "Iulius / Augustus" (July and August)',
+  'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sundial_in_Pompeii.jpg/960px-Sundial_in_Pompeii.jpg',
+  'An ancient stone sundial in Pompeii used to track hours and seasonal changes alongside the Roman calendar.',
+  'Early Roman calendars were a mess—they only had 355 days, so the seasons drifted out of sync and farmers didn''t know when to plant crops. In 45 BC, Julius Caesar worked with astronomers to create the Julian Calendar with 365 days divided into 12 months, plus one extra leap day every four years to keep the calendar lined up with Earth''s trip around the Sun.',
+  'Your wall calendar and phone clock run on a slightly tweaked version of Caesar''s system called the Gregorian calendar. We still use Rome''s 12-month structure, add February 29 every four years, and call the seventh and eighth months July (after Julius Caesar) and August (after Emperor Augustus).',
+  '["Before 45 BC, Rome''s 355-day lunar calendar drifted wildly out of sync with the seasons.", "Julius Caesar and astronomer Sosigenes created a 365-day solar calendar with 12 months and one extra leap day every four years."]'::jsonb,
+  '["In 1582, Pope Gregory XIII made a tiny 11-minute annual adjustment, creating the Gregorian calendar used worldwide today.", "All 12 month names come from Latin—including July for Julius Caesar and August for Augustus."]'::jsonb,
+  '["Astronomers measured Earth''s 365.25-day orbit around the Sun.", "Caesar made 46 BC 445 days long (the Year of Confusion) to realign the seasons.", "The year was split into 12 standardized months.", "Adding one leap day every four years kept holidays and seasons locked in place."]'::jsonb,
+  '[{"lead": "All 12 Month Names:", "detail": "From January to December, every month name on your calendar is Latin."}, {"lead": "February 29 Leap Years:", "detail": "Adding an extra day every four years is Julius Caesar''s 45 BC rule."}, {"lead": "July & August:", "detail": "Named directly after Roman leaders Julius Caesar and Caesar Augustus."}, {"lead": "Global Business & School Schedules:", "detail": "Airlines, banks, and schools coordinate dates using Rome''s 365-day framework."}]'::jsonb
+),
+(
+  'VII',
+  'The Latin Alphabet & English Words',
+  'Language, Time & News',
+  '"Lingua Latina" (The Latin language)',
+  'https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Trajan_inscription.jpg/960px-Trajan_inscription.jpg',
+  'Chiseled Roman capital letters on Trajan''s Column—the direct ancestor of modern printed alphabets.',
+  'As Roman soldiers, merchants, and lawmakers traveled across Europe, they spread their language—Latin—and their crisp capital letters carved into stone monuments. Even after the Roman Empire fell, scholars, doctors, and scientists kept using Latin as a shared international language for over a thousand years.',
+  'The 26-letter alphabet you are reading right now is the Roman alphabet, and roughly 60% of all English words come from Latin roots—including everyday words like "animal," "family," "video," and "library." Plus, languages like Spanish, French, Italian, and Portuguese all grew directly out of spoken Latin, and doctors and scientists still use Latin names for human bones and animal species.',
+  '["Romans reshaped early Greek and Etruscan letters into crisp stone-carved capitals with flat serifs so marble wouldn''t chip.", "Spoken Vulgar Latin blended with local accents across Europe, evolving into Spanish, French, Italian, Portuguese, and Romanian."]'::jsonb,
+  '["The Roman alphabet is used to write English and over 100 languages worldwide, while 60% of English words come from Latin.", "Doctors and scientists still use unchanging Latin names for human bones and animal species."]'::jsonb,
+  '["Roman stonecutters carved geometric capital letters easy to read from afar.", "Later scribes added lowercase letters and J, U, and W to make our 26-letter ABCs.", "Spoken Latin evolved into the five major Romance languages.", "Universities preserved Latin as a shared international language of science."]'::jsonb,
+  '[{"lead": "The 26-Letter Alphabet:", "detail": "Every text message, book, and street sign in English uses the Roman alphabet."}, {"lead": "60% of English Vocabulary:", "detail": "Words like video, audio, aquarium, campus, and extra are pure Latin."}, {"lead": "Romance Languages:", "detail": "Spanish, French, Italian, Portuguese, and Romanian grew directly out of spoken Latin."}, {"lead": "Science & Medical Names:", "detail": "Animal species (Homo sapiens) and bones (femur, cranium) still use Latin names."}]'::jsonb
+),
+(
+  'VIII',
+  'Bound Books & Daily News',
+  'Language, Time & News',
+  '"Codex" (Block of wood / bound book) & "Acta Diurna" (Daily Acts)',
+  'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg/960px-Colosseum_in_Rome%2C_Italy_-_April_2007.jpg',
+  'Major events at public landmarks like the Colosseum were reported daily on Rome''s Acta Diurna news boards.',
+  'For centuries, reading meant unrolling long, fragile papyrus scrolls with both hands, which made it hard to flip back and find a specific page. Romans popularized the "codex"—stacking folded sheets of parchment or papyrus and stitching them together inside a protective cover—and also posted daily stone or metal news bulletins called the Acta Diurna in public squares to share government news, trial results, and sports scores.',
+  'Every hardcover novel, school textbook, and notebook you flip through is a Roman codex, designed so you can easily turn pages and bookmark your spot. Meanwhile, Rome''s daily public news boards were the earliest ancestors of modern newspapers and live online news feeds.',
+  '["Instead of unrolling 30-foot scrolls, Romans popularized the codex—folding parchment sheets into stacks stitched inside wooden covers.", "Starting in 59 BC, Julius Caesar posted the daily Acta Diurna in the Forum to share Senate laws, trial verdicts, and sports scores."]'::jsonb,
+  '["Every hardcover book, textbook, and notebook uses hinged spine-bound pages invented for the Roman codex.", "The Latin phrase Acta Diurna (diurnalis = daily) evolved directly into the English words journal and journalism."]'::jsonb,
+  '["Scribes wrote on both sides of sturdy parchment, doubling storage capacity.", "Sheets were folded into packets and sewn along a spine inside wooden covers.", "Readers could flip straight to any page with one hand instead of unrolling a scroll.", "Official scribes posted the Acta Diurna daily in public squares to inform citizens."]'::jsonb,
+  '[{"lead": "Textbooks & Hardcover Novels:", "detail": "Every spine-bound book with numbered pages is a direct descendant of the Roman codex."}, {"lead": "Digital E-Readers:", "detail": "Tablets and e-readers still organize text into flip-style pages invented in Rome."}, {"lead": "Daily Newspapers & News Feeds:", "detail": "Rome''s Acta Diurna pioneered sharing daily headlines and sports scores with the public."}, {"lead": "The Word Journal:", "detail": "Comes straight from Acta Diurna (diurnalis = daily), giving us journals and journalism."}]'::jsonb
+)
+ON CONFLICT (roman_numeral) DO NOTHING;`;
+
+    // Application State
+    let selectedCategory = 'All';
+    let searchQuery = '';
+    let activeLegacyIndex = 0;
+    let activeModalTab = 'story';
+
+    /**
+     * Filter legacies based on selected category and search query
+     */
+    function getFilteredLegacies() {
+      return ROMAN_LEGACIES.filter((item) => {
+        const matchesCategory = selectedCategory === 'All' || item.category === selectedCategory;
+        if (!matchesCategory) return false;
+
+        if (!searchQuery.trim()) return true;
+        const q = searchQuery.toLowerCase();
+        return (
+          item.title.toLowerCase().includes(q) ||
+          item.latinTerm.toLowerCase().includes(q) ||
+          item.ancientSummary.toLowerCase().includes(q) ||
+          item.modernSummary.toLowerCase().includes(q) ||
+          item.category.toLowerCase().includes(q)
+        );
+      });
+    }
+
+    /**
+     * Render the spacious 1-to-2 column cards grid with side-by-side Ancient & Modern blocks
+     */
+    function renderCards() {
+      const grid = document.getElementById('legacies-grid');
+      const emptyState = document.getElementById('empty-state');
+      const resultsCount = document.getElementById('results-count');
+      const filtered = getFilteredLegacies();
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        resultsCount.textContent = '0 legacies match your search';
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      resultsCount.textContent =
+        filtered.length === ROMAN_LEGACIES.length
+          ? 'Showing all 8 Roman legacies • Click "Explore Full Story & Examples" on any card to dive deeper'
+          : `Showing ${filtered.length} of 8 Roman legacies • Click any card to dive deeper`;
+
+      grid.innerHTML = filtered
+        .map((legacy) => {
+          const originalIndex = ROMAN_LEGACIES.findIndex((item) => item.id === legacy.id);
+          return `
+            <article
+              onclick="openLegacyModal(${originalIndex})"
+              tabindex="0"
+              onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLegacyModal(${originalIndex});}"
+              role="button"
+              aria-label="Explore Legacy ${legacy.romanNumeral}: ${legacy.title}"
+              class="group bg-white border border-sandstone rounded-2xl overflow-hidden shadow-editorial hover:shadow-editorialHover hover:-translate-y-1 hover:border-bronze/70 transition-all duration-300 flex flex-col justify-between cursor-pointer animate-fade-up focus:outline-none focus:ring-2 focus:ring-crimson"
+            >
+              <div>
+                <!-- Widescreen Historical Photograph Banner with Bespoke SVG Fallback -->
+                <div class="relative aspect-16/9 w-full bg-parchment border-b border-sandstone/80 overflow-hidden">
+                  <img
+                    src="${legacy.imageUrl}"
+                    alt="${legacy.imageAlt}"
+                    loading="lazy"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    onerror="handleLegacyImageFallback(this, ${legacy.id})"
+                  />
+                  <div class="absolute top-3 left-3 flex items-center gap-2">
+                    <span class="font-cinzel font-bold text-xs sm:text-sm px-3 py-1 rounded-lg bg-white/95 backdrop-blur-xs text-crimson border border-sandstone shadow-2xs group-hover:bg-crimson group-hover:text-white group-hover:border-crimson transition-colors">
+                      ${legacy.romanNumeral}
+                    </span>
+                    <span class="text-[11px] sm:text-xs font-semibold tracking-wide px-3 py-1 rounded-full bg-white/95 backdrop-blur-xs text-charcoal border border-sandstone/80 shadow-2xs">
+                      ${legacy.category}
+                    </span>
+                  </div>
+                </div>
+
+                <div class="p-6 sm:p-7">
+                  <!-- Card Header: Title, Latin Root & Custom SVG Icon -->
+                  <div class="flex items-start justify-between gap-3 mb-4">
+                    <div>
+                      <h3 class="font-playfair font-bold text-2xl text-charcoal group-hover:text-crimson transition-colors leading-snug mb-1">
+                        ${legacy.title}
+                      </h3>
+                      <p class="font-playfair italic text-xs sm:text-sm text-bronze-dark">
+                        ${legacy.latinTerm}
+                      </p>
+                    </div>
+                    <div class="w-11 h-11 rounded-xl bg-bronze-light border border-bronze/25 text-crimson flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                      ${legacy.svgIcon}
+                    </div>
+                  </div>
+
+                  <!-- Two Structured Side-by-Side / Stacked Summary Blocks -->
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                    <div class="bg-travertine border border-sandstone/90 rounded-xl p-4">
+                      <div class="flex items-center gap-1.5 mb-2">
+                        <span class="w-2 h-2 rounded-full bg-bronze-dark"></span>
+                        <span class="font-cinzel text-[11px] font-bold uppercase tracking-wider text-bronze-dark">
+                          In Ancient Rome
+                        </span>
+                      </div>
+                      <p class="text-xs sm:text-[13.5px] text-charcoal leading-relaxed">
+                        ${legacy.ancientSummary}
+                      </p>
+                    </div>
+
+                    <div class="bg-crimson-light/50 border border-crimson/20 rounded-xl p-4">
+                      <div class="flex items-center gap-1.5 mb-2">
+                        <span class="w-2 h-2 rounded-full bg-crimson"></span>
+                        <span class="font-cinzel text-[11px] font-bold uppercase tracking-wider text-crimson">
+                          In the Modern World
+                        </span>
+                      </div>
+                      <p class="text-xs sm:text-[13.5px] text-charcoal leading-relaxed">
+                        ${legacy.modernSummary}
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Prominent Action Button -->
+              <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-sandstone/80 flex items-center justify-between">
+                <span class="inline-flex items-center justify-center w-full sm:w-auto gap-2 px-4 py-2.5 rounded-xl bg-parchment group-hover:bg-crimson text-charcoal group-hover:text-white font-semibold text-xs sm:text-sm transition-colors">
+                  <span>Explore Full Story &amp; Examples</span>
+                  <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+                </span>
+              </div>
+            </article>
+          `;
+        })
+        .join('');
+    }
+
+    /**
+     * Render the Side-by-Side "Then vs. Now" Comparison Table
+     */
+    function renderComparisonTable() {
+      const tbody = document.getElementById('comparison-table-body');
+      tbody.innerHTML = ROMAN_LEGACIES.map(
+        (legacy, idx) => `
+          <tr
+            onclick="openLegacyModal(${idx})"
+            class="hover:bg-travertine/90 transition-colors cursor-pointer group align-top"
+          >
+            <td class="py-4 px-4 sm:px-6">
+              <div class="flex items-center gap-2.5">
+                <span class="font-cinzel font-bold text-crimson">${legacy.romanNumeral}.</span>
+                <span class="font-semibold text-charcoal group-hover:text-crimson transition-colors">
+                  ${legacy.title}
+                </span>
+              </div>
+            </td>
+            <td class="py-4 px-4 sm:px-6 text-slateStone leading-relaxed">
+              ${legacy.tableAncient}
+            </td>
+            <td class="py-4 px-4 sm:px-6 text-charcoal font-medium leading-relaxed">
+              ${legacy.tableModern}
+            </td>
+            <td class="py-4 px-4 sm:px-6 text-slateStone leading-relaxed">
+              <div class="flex items-start justify-between gap-3">
+                <span>${legacy.tableMatter}</span>
+                <span class="shrink-0 text-xs font-bold text-crimson group-hover:translate-x-0.5 transition-transform mt-0.5">
+                  Read &rarr;
+                </span>
+              </div>
+            </td>
+          </tr>
+        `
+      ).join('');
+    }
+
+    /**
+     * Category & Search Handlers
+     */
+    function setCategory(category) {
+      selectedCategory = category;
+      document.querySelectorAll('.filter-tab').forEach((btn) => {
+        const isActive = btn.getAttribute('data-category') === category;
+        if (isActive) {
+          btn.className =
+            'filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-crimson text-white shadow-xs';
+        } else {
+          btn.className =
+            'filter-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-white text-charcoal border border-sandstone hover:border-bronze';
+        }
+      });
+      renderCards();
+    }
+
+    function clearSearch() {
+      const input = document.getElementById('legacy-search');
+      input.value = '';
+      searchQuery = '';
+      document.getElementById('clear-search-btn').classList.add('hidden');
+      renderCards();
+      input.focus();
+    }
+
+    function resetFilters() {
+      clearSearch();
+      setCategory('All');
+    }
+
+    /**
+     * Deep-Dive Exhibition Modal Controls
+     */
+    function openLegacyModal(index) {
+      activeLegacyIndex = index;
+      activeModalTab = 'story';
+      renderModalContent();
+
+      const modal = document.getElementById('legacy-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLegacyModal() {
+      const modal = document.getElementById('legacy-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function navigateModal(delta) {
+      activeLegacyIndex = (activeLegacyIndex + delta + ROMAN_LEGACIES.length) % ROMAN_LEGACIES.length;
+      renderModalContent();
+    }
+
+    function setModalTab(tabName) {
+      activeModalTab = tabName;
+      renderModalTabBody();
+    }
+
+    function renderModalContent() {
+      const legacy = ROMAN_LEGACIES[activeLegacyIndex];
+      document.getElementById('modal-numeral').textContent = legacy.romanNumeral;
+      document.getElementById('modal-category').textContent = legacy.category;
+      document.getElementById('modal-title').textContent = legacy.title;
+      document.getElementById('modal-latin').textContent = legacy.latinTerm;
+      document.getElementById('modal-icon-container').innerHTML = legacy.svgIcon;
+      document.getElementById('modal-step-indicator').textContent = `${legacy.romanNumeral} OF VIII`;
+
+      // Render modal exhibition photograph with SVG fallback and caption
+      const imageWrapper = document.getElementById('modal-image-wrapper');
+      imageWrapper.innerHTML = `
+        <img
+          src="${legacy.imageUrl}"
+          alt="${legacy.imageAlt}"
+          class="w-full h-full object-cover"
+          onerror="handleLegacyImageFallback(this, ${legacy.id})"
+        />
+      `;
+      document.getElementById('modal-image-caption').innerHTML = `
+        <span class="font-cinzel font-bold text-crimson shrink-0">ARCHIVE ${legacy.romanNumeral}:</span>
+        <span>${legacy.imageCaption}</span>
+      `;
+
+      renderModalTabBody();
+    }
+
+    function renderModalTabBody() {
+      const legacy = ROMAN_LEGACIES[activeLegacyIndex];
+      const container = document.getElementById('modal-tab-content');
+
+      // Update active tab button styles
+      document.querySelectorAll('.modal-tab-btn').forEach((btn) => {
+        const isCurrent = btn.getAttribute('data-modal-tab') === activeModalTab;
+        if (isCurrent) {
+          btn.className =
+            'modal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-charcoal text-white';
+        } else {
+          btn.className =
+            'modal-tab-btn px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all cursor-pointer bg-parchment text-charcoal hover:bg-sandstone/60';
+        }
+      });
+
+      if (activeModalTab === 'story') {
+        container.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 animate-fade-up">
+            <div class="bg-travertine border border-sandstone rounded-xl p-5 space-y-3">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-bronze-dark"></span>
+                <span class="font-cinzel text-xs font-bold uppercase tracking-wider text-bronze-dark">
+                  The Roman Backstory (Then)
+                </span>
+              </div>
+              ${legacy.deepDiveAncient
+                .map(
+                  (para) => `
+                <p class="text-sm text-charcoal leading-relaxed">
+                  ${para}
+                </p>
+              `
+                )
+                .join('')}
+            </div>
+
+            <div class="bg-crimson-light/55 border border-crimson/20 rounded-xl p-5 space-y-3">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-crimson"></span>
+                <span class="font-cinzel text-xs font-bold uppercase tracking-wider text-crimson">
+                  How We Use It Today (Now)
+                </span>
+              </div>
+              ${legacy.deepDiveModern
+                .map(
+                  (para) => `
+                <p class="text-sm text-charcoal leading-relaxed">
+                  ${para}
+                </p>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+        `;
+      } else if (activeModalTab === 'mechanics') {
+        container.innerHTML = `
+          <div class="bg-travertine border border-sandstone rounded-xl p-5 animate-fade-up">
+            <h4 class="font-cinzel text-xs font-bold uppercase tracking-wider text-bronze-dark mb-4">
+              How It Worked: Step by Step
+            </h4>
+            <ul class="space-y-3.5">
+              ${legacy.howItWorked
+                .map(
+                  (point, i) => `
+                <li class="flex items-start gap-3 text-sm text-charcoal leading-relaxed">
+                  <span class="w-6 h-6 rounded-full bg-white border border-sandstone text-crimson font-cinzel font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                    ${i + 1}
+                  </span>
+                  <span>${point}</span>
+                </li>
+              `
+                )
+                .join('')}
+            </ul>
+          </div>
+        `;
+      } else {
+        container.innerHTML = `
+          <div class="bg-travertine border border-sandstone rounded-xl p-5 animate-fade-up">
+            <h4 class="font-cinzel text-xs font-bold uppercase tracking-wider text-crimson mb-4">
+              Where You See It Today
+            </h4>
+            <ul class="space-y-3.5">
+              ${legacy.modernExamples
+                .map(
+                  (ex) => `
+                <li class="flex items-start gap-3 text-sm text-charcoal leading-relaxed">
+                  <span class="text-bronze-dark font-bold mt-0.5">&#10022;</span>
+                  <span>
+                    <strong class="text-charcoal">${ex.lead}</strong> ${ex.detail}
+                  </span>
+                </li>
+              `
+                )
+                .join('')}
+            </ul>
+          </div>
+        `;
+      }
+    }
+
+    /**
+     * Neon SQL Schema Modal & Clipboard Controls
+     */
+    function openNeonModal() {
+      document.getElementById('neon-sql-code').textContent = NEON_SQL_SCRIPT;
+      const modal = document.getElementById('neon-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeNeonModal() {
+      const modal = document.getElementById('neon-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function copyNeonSql() {
+      const textarea = document.createElement('textarea');
+      textarea.value = NEON_SQL_SCRIPT;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        const label = document.getElementById('copy-sql-label');
+        label.textContent = 'Copied to Clipboard!';
+        setTimeout(() => {
+          label.textContent = 'Copy SQL to Clipboard';
+        }, 2200);
+      } catch (err) {
+        console.error('Copy failed:', err);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    /**
+     * Initialize Event Listeners & Initial Render
+     */
+    document.addEventListener('DOMContentLoaded', () => {
+      renderCards();
+      renderComparisonTable();
+
+      const searchInput = document.getElementById('legacy-search');
+      const clearBtn = document.getElementById('clear-search-btn');
+
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        if (searchQuery.length > 0) {
+          clearBtn.classList.remove('hidden');
+        } else {
+          clearBtn.classList.add('hidden');
+        }
+        renderCards();
+      });
+
+      // Close modals on backdrop click
+      document.getElementById('legacy-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'legacy-modal') closeLegacyModal();
+      });
+      document.getElementById('neon-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'neon-modal') closeNeonModal();
+      });
+
+      // Keyboard navigation for modals
+      document.addEventListener('keydown', (e) => {
+        const legacyModalOpen = !document.getElementById('legacy-modal').classList.contains('hidden');
+        const neonModalOpen = !document.getElementById('neon-modal').classList.contains('hidden');
+
+        if (e.key === 'Escape') {
+          if (legacyModalOpen) closeLegacyModal();
+          if (neonModalOpen) closeNeonModal();
+        } else if (legacyModalOpen && e.key === 'ArrowRight') {
+          navigateModal(1);
+        } else if (legacyModalOpen && e.key === 'ArrowLeft') {
+          navigateModal(-1);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
